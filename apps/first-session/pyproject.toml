@@ -1,0 +1,19 @@
+[project]
+name = "first-session"
+version = "0.1.0"
+description = "First Tinker session: confirm the API key works and list available models."
+requires-python = ">=3.12"
+dependencies = ["lab-core", "tinker-cookbook>=0.8"]
+
+[project.scripts]
+first-session = "first_session.main:main"
+
+[tool.uv.sources]
+lab-core = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/first_session"]
